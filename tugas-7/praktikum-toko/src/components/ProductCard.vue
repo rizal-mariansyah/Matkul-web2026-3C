@@ -15,8 +15,9 @@ const cartStore = useCartStore();
 
 // Fungsi yang dijalankan ketika tombol Beli diklik
 function beliProduk() {
-  // Mengirim data produk ke fungsi addToCart
   cartStore.addToCart(props.product);
+
+  alert(props.product.name + " berhasil ditambahkan ke keranjang!");
 }
 </script>
 <template>

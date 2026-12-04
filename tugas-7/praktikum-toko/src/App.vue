@@ -1,31 +1,22 @@
 <script setup>
+// Mengambil store keranjang dari Pinia
 import { useCartStore } from "./stores/cart";
-import { storeToRefs } from "pinia";
 
-// Menghubungkan aplikasi dengan Pinia
+// Menghubungkan aplikasi dengan keranjang
 const cartStore = useCartStore();
-
-// Mengambil jumlah produk secara reaktif
-const { jumlahProduk } = storeToRefs(cartStore);
 </script>
+
 <template>
   <div class="aplikasi-toko">
-    <!-- Bagian navigasi aplikasi -->
     <header class="navbar">
       <h2>Toko Sederhana</h2>
 
       <nav>
-        <!-- Link menuju halaman utama -->
         <RouterLink to="/">Home</RouterLink>
-
-        <!-- Link menuju halaman keranjang -->
-        <RouterLink to="/cart">
-          Keranjang ({{ jumlahProduk }})
-        </RouterLink>
+        <RouterLink to="/cart">Keranjang</RouterLink>
       </nav>
     </header>
 
-    <!-- Tempat menampilkan halaman sesuai URL -->
     <RouterView />
   </div>
 </template>
