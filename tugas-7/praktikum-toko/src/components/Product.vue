@@ -21,6 +21,7 @@ function beliProduk() {
 </script>
 <template>
   <div class="product-card">
+    <img :src="product.image" :alt="product.name" class="product-image" />
     <h3>{{ product.name }}</h3>
     <p>{{ product.description }}</p>
     <strong>{{ product.price.toLocaleString("id-ID") }}</strong>
@@ -57,5 +58,13 @@ function beliProduk() {
   background: #2563eb;
   color: white;
   cursor: pointer;
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 10px;
 }
 </style>

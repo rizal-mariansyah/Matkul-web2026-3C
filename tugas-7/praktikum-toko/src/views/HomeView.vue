@@ -1,24 +1,33 @@
 <script setup>
 import ProductCard from "../components/Product.vue";
 
+import gambarLaptop from '../assets/Laptop.jpg'
+import gambarMouse from '../assets/mouse.jpg'
+import gambarKeyboard from '../assets/keyboard.jpg'
+
+
 const daftarProduk = [
   {
     id: 1,
     name: "laptop",
     description: "laptop gaming performa tinggi",
     price: 10000000,
+     image: gambarLaptop
   },
   {
     id: 2,
     name: "mouse gaming",
     description: "mouse gaming wireless praktis",
     price: 200000,
+    image: gambarMouse
+    
   },
   {
     id: 3,
     name: "keyboard gaming",
     description: "keyboard gaming tampilan keren",
     price: 3000000,
+    image: gambarKeyboard
   },
 ];
 </script>
