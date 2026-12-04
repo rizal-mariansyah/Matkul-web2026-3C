@@ -41,7 +41,21 @@ function beliProduk() {
   margin-bottom: 10px;
 }
 
+.product-card p {
+  color: #666;
+}
 
+.product-card strong {
+  display: block;
+  margin: 15px 0;
+}
 
-
+.product-card button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
 </style>

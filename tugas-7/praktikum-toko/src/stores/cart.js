@@ -28,7 +28,7 @@ export const useCartStore = defineStore('cart', {
   },
 
   // GETTERS: mengambil atau menghitung data dari state
-  
+
   getters: {
     jumlahProduk: (state) => {
       return state.items.reduce(
