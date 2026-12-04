@@ -19,3 +19,12 @@ function beliProduk() {
   cartStore.addToCart(props.product);
 }
 </script>
+<template>
+  <div class="product-card">
+    <h3>{{ product.name }}</h3>
+    <p>{{ product.description }}</p>
+    <strong>{{ product.price.toLocaleString("id-ID") }}</strong>
+
+    <button @click="beliProduk">Beli Sekarang</button>
+  </div>
+</template>
