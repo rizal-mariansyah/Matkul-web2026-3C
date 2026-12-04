@@ -23,3 +23,19 @@ const daftarProduk = [
 ];
 
 </script>
+
+<template>
+  <main class="halaman-home">
+    <h1>Katalog Produk</h1>
+    <p class="subjudul">Berikut adalah daftar produk yang tersedia di toko kami:</p>
+    <div class="daftar-produk">
+      <ProductCard
+        v-for="produk in daftarProduk"
+        :key="produk.id"
+        :product="produk"
+      />
+    
+    </div>
+  </main>
+
+</template>
