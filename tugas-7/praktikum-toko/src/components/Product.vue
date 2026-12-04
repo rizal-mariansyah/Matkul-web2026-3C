@@ -28,3 +28,20 @@ function beliProduk() {
     <button @click="beliProduk">Beli Sekarang</button>
   </div>
 </template>
+
+<style scoped>
+.product-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
+
+.product-card h3 {
+  margin-bottom: 10px;
+}
+
+
+
+
+</style>
