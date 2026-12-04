@@ -1,5 +1,5 @@
 <script setup>
-import ProductCard from "../components/Product.vue";
+import ProductCard from "../components/ProductCard.vue";
 
 import gambarLaptop from '../assets/Laptop.jpg'
 import gambarMouse from '../assets/mouse.jpg'

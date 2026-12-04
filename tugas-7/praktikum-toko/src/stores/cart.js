@@ -1,15 +1,13 @@
 
 import { defineStore } from 'pinia'
 
-// Membuat store bernama 'cart' untuk mengelola keranjang belanja
-
 export const useCartStore = defineStore('cart', {
+  // Data keranjang dimulai dari kosong
   state: () => ({
     items: []
   }),
 
-   // ACTIONS: kumpulan fungsi untuk mengubah data keranjang
-
+  // Fungsi untuk menambahkan produk
   actions: {
     addToCart(product) {
       const produkAda = this.items.find(
@@ -27,8 +25,7 @@ export const useCartStore = defineStore('cart', {
     }
   },
 
-  // GETTERS: mengambil atau menghitung data dari state
-
+  // Menghitung total barang
   getters: {
     jumlahProduk: (state) => {
       return state.items.reduce(
