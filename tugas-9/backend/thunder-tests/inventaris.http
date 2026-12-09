@@ -1,0 +1,15 @@
+### GET Semua Inventaris
+GET http://localhost:3000/api/inventaris
+
+### GET Detail Inventaris
+GET http://localhost:3000/api/inventaris/1
+
+### POST Tambah Inventaris
+POST http://localhost:3000/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Laptop",
+  "jumlah": 10,
+  "kondisi": "Baik"
+}

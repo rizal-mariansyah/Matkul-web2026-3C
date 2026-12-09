@@ -1,0 +1,14 @@
+[
+    {
+        "_id": "d0b13542-86cd-440c-94ad-1f27f26b922b",
+        "colId": "history",
+        "containerId": "",
+        "name": "http://localhost:3000/api/inventaris",
+        "url": "http://localhost:3000/api/inventaris",
+        "method": "GET",
+        "sortNum": 0,
+        "created": "2026-12-09T09:45:13.475Z",
+        "modified": "2026-12-09T09:45:13.475Z",
+        "headers": []
+    }
+]
