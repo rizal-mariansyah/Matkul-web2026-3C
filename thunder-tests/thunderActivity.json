@@ -5,10 +5,28 @@
         "containerId": "",
         "name": "http://localhost:3000/api/inventaris",
         "url": "http://localhost:3000/api/inventaris",
-        "method": "GET",
+        "method": "POST",
         "sortNum": 0,
         "created": "2026-12-09T09:45:13.475Z",
-        "modified": "2026-12-09T09:45:13.475Z",
-        "headers": []
+        "modified": "2026-12-09T09:56:48.185Z",
+        "headers": [
+            {
+                "name": "User-Agent",
+                "value": "Thunder Client (https://www.thunderclient.com)",
+                "isDisabled": true
+            }
+        ],
+        "body": {
+            "type": "json",
+            "raw": [
+                "",
+                "{",
+                "  \"nama\": \"Printer\",",
+                "  \"jumlah\": 5,",
+                "  \"kondisi\": \"Baik\"",
+                "}"
+            ],
+            "form": []
+        }
     }
 ]
