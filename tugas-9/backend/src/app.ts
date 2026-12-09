@@ -44,3 +44,16 @@ app.get('/', (c) => {
 
 export default app
 
+
+ // GET inventaris berdasarkan ID
+app.get('/api/inventaris/:id', (c) => {
+  const id = Number(c.req.param('id'))
+
+  const barang = inventaris.find((item) => item.id === id)
+
+  if (!barang) {
+    return c.json({ pesan: 'Barang tidak ditemukan' }, 404)
+  }
+
+  return c.json(barang)
+})
