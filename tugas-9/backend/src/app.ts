@@ -57,3 +57,31 @@ app.get('/api/inventaris/:id', (c) => {
 
   return c.json(barang)
 })
+
+// POST menambahkan barang baru
+
+type Barang = {
+  nama: string
+  jumlah: number
+  kondisi: string
+}
+
+app.post('/api/inventaris', async (c) => {
+  const body = await c.req.json<Barang>()
+
+  const barangBaru = {
+    id: inventaris.length > 0
+      ? Math.max(...inventaris.map((item) => item.id)) + 1
+      : 1,
+    nama: body.nama,
+    jumlah: body.jumlah,
+    kondisi: body.kondisi
+  }
+
+  inventaris.push(barangBaru)
+
+  return c.json({
+    pesan: 'Barang berhasil ditambahkan',
+    data: barangBaru
+  }, 201)
+})
