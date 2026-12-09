@@ -33,7 +33,11 @@ const inventaris = [
   }
 ]
 
-// Endpoint sementara
+// get semua data inventaris
+app.get('/api/inventaris', (c) => {
+  return c.json(inventaris)
+})
+
 app.get('/', (c) => {
   return c.text('API Inventaris Laboratorium')
 })
